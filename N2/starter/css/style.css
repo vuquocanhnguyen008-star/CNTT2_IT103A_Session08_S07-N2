@@ -1,0 +1,57 @@
+/* 1. Thiết lập chung */
+* {
+  box-sizing: border-box;
+}
+
+/* 2. Định dạng trang */
+body {
+  font-family: 'Work Sans', Arial, sans-serif;
+  line-height: 1.5;
+  color: #2e2a26;
+  background-color: #f6f1ea;
+}
+
+/* 3. Tên cửa hàng */
+.site-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #8a3d1c;
+}
+
+/* 4. Tiêu đề chính */
+h1 {
+  font-size: 1.75rem;
+  color: #8a3d1c;
+}
+
+/* 5. Thẻ món ăn */
+.dish-card {
+  width: 20rem;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.25rem 1.5rem;
+  background-color: #ffffff;
+  border-width: 1px 1px 1px 6px;
+  border-style: solid;
+  border-color: #ddd5ca #ddd5ca #ddd5ca #b45a32;
+  border-radius: 10px;
+}
+
+/* 6. Tên món ăn */
+.dish-name {
+  font-size: 1.25rem;
+  color: #8a3d1c;
+  margin: 0 0 0.5rem;
+}
+
+/* 7. Giá món ăn */
+.dish-price {
+  font-weight: 700;
+  color: #8a3d1c;
+  margin: 0;
+}
+
+/* 8. Chân trang */
+footer {
+  font-size: 0.875rem;
+  color: #5b534b;
+}
